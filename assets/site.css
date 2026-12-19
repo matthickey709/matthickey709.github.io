@@ -112,7 +112,8 @@ h1 {
   margin: 0 0 1rem;
 }
 .lede {
-  font-size: 1.35rem;
+  font-size: 1.25rem;
+  line-height: 1.45;
   margin: 0;
 }
 .school {
