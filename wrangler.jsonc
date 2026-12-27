@@ -5,6 +5,8 @@
   "compatibility_date": "2026-12-17",
   "workers_dev": true,
   "preview_urls": true,
+  // Turns on a separate preview for each branch. Nothing to configure yet.
+  "previews": {},
   "assets": {
     "directory": "."
   }
