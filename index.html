@@ -1,72 +1,191 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Matthew Hickey</title>
-  <meta name="description" content="Matthew Hickey, Senior Product Manager. B.Eng in Computer Engineering, Memorial University.">
-  <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#e9ebe5" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#121a22" media="(prefers-color-scheme: dark)">
-  <meta property="og:title" content="Matthew Hickey">
-  <meta property="og:description" content="Senior Product Manager. B.Eng in Computer Engineering, Memorial University.">
-  <meta property="og:url" content="https://mhickey.ca/">
-  <meta property="og:type" content="website">
-  <link rel="canonical" href="https://mhickey.ca/">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/site.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matthew Hickey</title>
+<meta name="description" content="Matthew Hickey, senior product manager in St. John’s, Newfoundland. Games, apps and projects.">
+<link rel="canonical" href="https://mhickey.ca/">
+<meta property="og:title" content="Matthew Hickey">
+<meta property="og:description" content="Matthew Hickey, senior product manager in St. John’s, Newfoundland. Games, apps and projects.">
+<meta property="og:url" content="https://mhickey.ca/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://mhickey.ca/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="alternate" type="text/html" href="/resume" title="Plain resume">
+<link rel="stylesheet" href="assets/site.css">
+<script>
+// Hold the page back while the moving version loads, so the still one doesn't flash up first.
+// If it takes too long, show the still one and leave it there.
+{
+  let pick = null; try { pick = localStorage.getItem('motion'); } catch {}
+  if (pick ? pick === 'on' : !matchMedia('(prefers-reduced-motion: reduce)').matches && !navigator.connection?.saveData) {
+    document.documentElement.classList.add('wait');
+    setTimeout(() => document.documentElement.classList.remove('wait'), 5000);
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "Matthew Hickey",
+    "jobTitle": "Senior Product Manager",
+    "email": "matthew.hickey.nl@gmail.com",
+    "url": "https://mhickey.ca/",
+    "sameAs": [
+      "https://www.linkedin.com/in/matthewjhickey",
+      "https://github.com/matthickey709"
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "St. John's",
+      "addressRegion": "NL",
+      "addressCountry": "CA"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Memorial University"
+    },
+    "hasCredential": {
+      "@type": "EducationalOccupationalCredential",
+      "name": "B.Eng in Computer Engineering"
+    },
+    "award": "University Medal for Academic Excellence",
+    "knowsAbout": [
+      "Product management",
+      "Fraud detection",
+      "Payments",
+      "APIs"
+    ]
+  }
+}
+</script>
 </head>
 <body>
-  <main class="page">
-    <figure class="scene">
-      <canvas id="outport" role="img" aria-label="Generated drawing of a small fishing settlement"></canvas>
-      <figcaption>
-        <span id="outport-name" class="place">Outport</span>
-        <button id="outport-again" type="button">Generate another</button>
-      </figcaption>
-    </figure>
-
-    <div class="text">
-      <header>
-        <h1>Matthew Hickey</h1>
-        <p class="lede">Senior Product Manager<br>
-          B.Eng in Computer Engineering, Memorial University, 2021</p>
-        <p class="school">Ranked first in class, University Medal for Academic Excellence</p>
-      </header>
-
-      <section aria-labelledby="projects">
-        <h2 id="projects">Projects</h2>
-        <ol class="work">
-          <li>
-            <span class="when">Now</span>
-            <div>
-              <a href="https://alpinefairways.ca" target="_blank" rel="noopener">Alpine Fairways Holdings</a>
-              <p>A holding company and its products: a daily guessing game, a Guinness rating app and a Jeopardy-style trivia app.</p>
-            </div>
-          </li>
-          <li>
-            <span class="when">2021</span>
-            <div>
-              <a href="https://github.com/matthickey709/gdmc" target="_blank" rel="noopener">Minecraft settlement generator</a>
-              <p>Procedurally generates believable Minecraft settlements. 7th overall and 2nd for aesthetics in the worldwide Generative Design in Minecraft competition. The harbour on this page is a small cousin of it.</p>
-            </div>
-          </li>
-        </ol>
-      </section>
-
-      <section aria-labelledby="contact">
-        <h2 id="contact">Contact</h2>
-        <p class="contact">
-          <a href="mailto:matthew.hickey.nl@gmail.com">matthew.hickey.nl@gmail.com</a>
-          <a href="https://linkedin.com/in/matthewjhickey" target="_blank" rel="noopener">LinkedIn</a>
-        </p>
-      </section>
-
-      <footer>&copy; <span id="year">2026</span> Matthew Hickey</footer>
-    </div>
-  </main>
-  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
-  <script src="assets/outport.js" defer></script>
+<header>
+  <a class="me" href="#top">Matthew Hickey</a>
+  <nav>
+    <a href="/resume">Resume</a>
+    <a href="mailto:matthew.hickey.nl@gmail.com">Email</a>
+    <a href="https://www.linkedin.com/in/matthewjhickey">LinkedIn</a>
+    <button id="motion" type="button" hidden>Stop motion</button>
+  </nav>
+</header>
+<main id="top">
+<div id="stage"><div id="pin">
+<canvas id="gl" aria-hidden="true"></canvas>
+<article data-k="name">
+  <div class="say">
+    <h1>Matthew<br>Hickey</h1>
+    <p>Senior product manager in St. John’s, Newfoundland, working on fraud detection. These are some of his own games, apps and projects.</p>
+  </div>
+</article>
+<article data-k="case">
+  <div class="say">
+    <h2>The Daily Suspect</h2>
+    <p>Twenty yes or no questions to work out one mystery celebrity. A new case opens every midnight.</p>
+    <p><a class="go" href="https://suspect.alpinefairways.ca">Play today’s case</a></p>
+  </div>
+  <figure><img loading="lazy" src="assets/case.png" width="440" height="431" alt="A pixel-art case file with the name, alias and birth date blacked out"></figure>
+</article>
+<article data-k="pint">
+  <div class="say">
+    <h2>Proper Drop</h2>
+    <p>Score the pint in front of you out of 10 and find the best pour in town.</p>
+    <p class="score"><b>8.6</b> Wicked</p>
+    <p><a class="go" href="https://properdrop.ca">Rate a pint</a></p>
+  </div>
+  <figure><svg viewBox="0 0 20 32" style="height: 440px; width: auto; display: block" role="img" aria-label="Proper Drop's pint glass, filled to 8.6"><defs><clipPath id="pcs"><path d="M2.5 1H17.5L17.3 4.2Q18.7 6.2 17.4 8.4L15 31H5L2.6 8.4Q1.3 6.2 2.7 4.2Z"></path></clipPath><linearGradient id="pss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A2117"></stop><stop offset="1" stop-color="#1C100B"></stop></linearGradient></defs><path d="M2.5 1H17.5L17.3 4.2Q18.7 6.2 17.4 8.4L15 31H5L2.6 8.4Q1.3 6.2 2.7 4.2Z" fill="rgba(243,236,221,0.06)"></path><g clip-path="url(#pcs)"><rect x="0" y="5" width="20" height="3.4" fill="#E6D5AE"></rect><rect x="0" y="8.2" width="20" height="30" fill="url(#pss)"></rect></g><path d="M2.5 1H17.5L17.3 4.2Q18.7 6.2 17.4 8.4L15 31H5L2.6 8.4Q1.3 6.2 2.7 4.2Z" fill="none" stroke="rgba(243,236,221,0.55)" stroke-width="0.3" stroke-linejoin="round"></path></svg></figure>
+</article>
+<article data-k="board">
+  <div class="say">
+    <h2>Game Night Trivia</h2>
+    <p>The host runs the board on the TV. Everyone answers from their phone.</p>
+    <p><a class="go" href="https://trivia.alpinefairways.ca">Host a game</a></p>
+  </div>
+  <figure><img loading="lazy" src="assets/board.png" width="520" height="396" alt="A trivia board: The Rock, Movies, Science, Sports and Words, from 200 to 800"></figure>
+</article>
+<article data-k="town">
+  <div class="say">
+    <h2>Minecraft settlement generator</h2>
+    <p>Builds a town on a landscape it has never seen. 7th overall and 2nd for aesthetics in a worldwide competition, as a team of two. The harbour shown is a small cousin of it.</p>
+    <p><a class="go" href="https://github.com/matthickey709/gdmc">See the code</a></p>
+  </div>
+  <figure><img loading="lazy" src="assets/town.png" width="560" height="407" alt="A small harbour town built from blocks"></figure>
+</article>
+<article data-k="sheet">
+  <div class="say">
+    <h2>All on one page</h2>
+    <p>Every role, project and date, with nothing moving.</p>
+    <p><a class="go" href="/resume">Open the resume</a></p>
+  </div>
+</article>
+</div></div>
+<div id="resume" class="paper">
+  <section aria-labelledby="work">
+    <h2 id="work">Work</h2>
+    <ul>
+      <li>
+        <span class="when">2025 to now</span>
+        <div>
+          <h3>Senior Product Manager, fraud detection</h3>
+        </div>
+      </li>
+      <li>
+        <span class="when">2024 to 2025</span>
+        <div>
+          <h3>Product Manager, instant payments fraud</h3>
+        </div>
+      </li>
+      <li>
+        <span class="when">2023 to 2024</span>
+        <div>
+          <h3>Product Manager, APIs</h3>
+        </div>
+      </li>
+      <li>
+        <span class="when">2021 to 2023</span>
+        <div>
+          <h3>Product Manager, data integrations</h3>
+        </div>
+      </li>
+      <li>
+        <span class="when">2021</span>
+        <div>
+          <h3>Senior Software Developer</h3>
+        </div>
+      </li>
+    </ul>
+  </section>
+  <section aria-labelledby="education">
+    <h2 id="education">Education</h2>
+    <ul>
+      <li>
+        <span class="when">2021</span>
+        <div>
+          <h3>B.Eng in Computer Engineering, Memorial University</h3>
+          <p>Ranked first in class. University Medal for Academic Excellence.</p>
+        </div>
+      </li>
+      <li>
+        <span class="when">2017 to 2020</span>
+        <div>
+          <h3>Five engineering work terms</h3>
+          <p>Software and hardware, from enterprise search to holographic displays.</p>
+        </div>
+      </li>
+    </ul>
+  </section>
+  <p class="end"><a href="mailto:matthew.hickey.nl@gmail.com">matthew.hickey.nl@gmail.com</a></p>
+</div>
+</main>
+<script src="assets/town.js"></script>
+<script src="assets/scene.js"></script>
+<script src="assets/app.js"></script>
 </body>
 </html>
