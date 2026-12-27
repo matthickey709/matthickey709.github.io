@@ -1,0 +1,11 @@
+{
+  // Static site on Cloudflare Workers. No build step: the repo root is the site,
+  // minus whatever .assetsignore lists.
+  "name": "mhickey-ca",
+  "compatibility_date": "2026-12-17",
+  "workers_dev": true,
+  "preview_urls": true,
+  "assets": {
+    "directory": "."
+  }
+}
